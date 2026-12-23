@@ -1349,6 +1349,18 @@
       "artworkURL": "https://www.bluewave97.com/wp-content/uploads/2023/05/cropped-512x512-1-300x300.png",
       "restricted": true,
       "restrictedReason": "Terms not verified (the broadcaster's terms could not be read or were not found; Thai law gives broadcasters rights over their broadcasts). Action: read its terms of use or get its permission, then unflag."
+    },
+    {
+      "id": "longwave-errata",
+      "name": "Longwave",
+      "streamURL": "https://radio.errata.page/stream.mp3",
+      "genre": "Ambient",
+      "country": "US",
+      "language": "en",
+      "bitrate": 128,
+      "codec": "mp3",
+      "homepage": "https://radio.errata.page/",
+      "artworkURL": "https://radio.errata.page/logo-1000.png"
     }
   ]
 }
